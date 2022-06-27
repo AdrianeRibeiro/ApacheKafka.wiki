@@ -1,5 +1,6 @@
 ### Apache Kafka:
 - Sistema de streams de dados.
+- Velocidade enorme, escalável, alta disponibilidade.
 - Ele armazena esses dados. É muito rápido na gravação e leitura de dados.
 - Recebe os dados. Na ordem que recebe ele persiste. Os dados são imutáveis. Não muda nada. 
 - Os dados vão estar um atrás do outro.
@@ -25,3 +26,6 @@ producer -> tópico <- consumidor A
                       consumidor B
                       consumidor C
 ```
+
+Fonte: FullCycle
+![image](https://user-images.githubusercontent.com/52608531/175930522-00c2036d-56c7-44c7-81ae-06ee35a6e71d.png)
