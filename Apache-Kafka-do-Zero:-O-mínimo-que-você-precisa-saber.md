@@ -18,6 +18,7 @@ broker -> LOG
 
 ```
 Um tópico pode ter vários consumidores
+É possível ler as mensagens desde o início
 
 producer -> tópico <- consumidor A
                       consumidor B
