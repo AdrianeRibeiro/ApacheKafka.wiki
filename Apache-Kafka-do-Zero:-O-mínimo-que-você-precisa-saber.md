@@ -30,5 +30,7 @@ producer -> tópico <- consumidor A
 
 ### Como funciona o kafka:
 
-Fonte: FullCycle
-![image](https://user-images.githubusercontent.com/52608531/175930522-00c2036d-56c7-44c7-81ae-06ee35a6e71d.png)
+**Fonte: FullCycle**
+![image](https://user-images.githubusercontent.com/52608531/176418843-d8db0d5c-385f-43f5-a892-7693ff261e9b.png)
+
+
