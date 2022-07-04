@@ -42,4 +42,10 @@ producer -> tópico <- consumidor A
 
 ![image](https://user-images.githubusercontent.com/52608531/176425934-cb33c2ee-7eb6-4440-8678-758d2b09df0b.png)
 
+![image](https://user-images.githubusercontent.com/52608531/177145458-73703b2f-fba4-4f51-9d45-809890e8fde0.png)
 
+![image](https://user-images.githubusercontent.com/52608531/177145495-34849720-5909-4546-be01-9f4a63bb3780.png)
+
+![image](https://user-images.githubusercontent.com/52608531/177145527-b8fc3f86-bc62-4582-b3a0-9f0a21eca28a.png)
+
+![image](https://user-images.githubusercontent.com/52608531/177145577-dac2fac2-31bf-4303-b48d-fc34d99c0d7a.png)
